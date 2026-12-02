@@ -80,19 +80,24 @@ jobs:
         with:
           role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
           aws-region: ${{ vars.AWS_REGION }}
-      - name: Deploy the static export
+      - name: Check the current production branch head
+        id: release
+        if: ${{ !inputs.dry-run }}
         env:
-          <<: *deploy-config
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [[ "${{ inputs.dry-run }}" == "true" ]]; then
-            exec pnpm run deploy --dry-run
-          fi
-
-          current_sha=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
-          if [[ "$GITHUB_SHA" != "$current_sha" ]]; then
+          current_sha=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          if [[ "$GITHUB_SHA" == "$current_sha" ]]; then
+            echo "current=true" >> "$GITHUB_OUTPUT"
+          else
             echo "::notice::Skipping deployment: this export is not from the current main HEAD."
-            exit 0
           fi
-
-          exec pnpm run deploy
+      - name: Deploy the static export
+        if: inputs.dry-run || steps.release.outputs.current == 'true'
+        env: *deploy-config
+        run: |
+          if [[ "${{ inputs.dry-run }}" == "true" ]]; then
+            pnpm run deploy --dry-run
+          else
+            pnpm run deploy
+          fi
