@@ -1,20 +1,47 @@
 packages:
   - '.'
+
+# The only dependencies permitted to run install scripts.
 allowBuilds:
-  esbuild: true
-  sharp: true
+  esbuild: true # native binary, fetched by its install script
+  sharp: true # libvips bindings, native binary fetched at install time
+
+# Exempt from the wait: 6 scope glob(s), 18 first-party package(s).
+# First-party membership comes from what pyramation publishes on npm — waiting on your own release protects nothing.
 minimumReleaseAgeExclude:
-  - '@constructive-io/static-site-deploy'
+  - "@constructive-db/*"
+  - "@constructive-io/*"
+  - "@launchql/*"
+  - "@pgpm/*"
+  - "@pgpmjs/*"
+  - "@pgsql/*"
+  - 12factor-env
+  - "@latex2js/macros"
+  - "@latex2js/pstricks"
+  - "@latex2js/settings"
+  - "@latex2js/utils"
+  - appstash
+  - find-and-require-package-json
   - gen-llm-md
+  - inquirerer
   - jsonldjs
-  - '@latex2js/macros@3.2.0'
-  - '@latex2js/pstricks@4.2.0'
-  - '@latex2js/settings@4.2.0'
-  - '@latex2js/utils@4.2.0'
-  - latex2js@4.5.0
-  - latex2react@4.4.3
-  - mathjaxjs-react@4.2.0
-  - mathjaxjs@4.2.0
+  - latex2js
+  - latex2react
+  - mathjaxjs
+  - mathjaxjs-react
+  - nested-obj
+  - pnpm-policy
+  - yamlize
+  - yanse
 overrides:
-  '@types/react': 19.2.10
-  '@types/react-dom': 19.2.3
+  '@types/react': 19.3.0
+  '@types/react-dom': 19.3.0
+
+# Managed by pnpm-policy — run `pnpm-policy generate` after editing pnpm-policy.yaml.
+
+# A third-party release must be 2d old before it can be installed.
+# Most malicious releases are found and yanked well inside that window.
+minimumReleaseAge: 2880
+
+# Transitive dependencies must come from the registry, not from git or a URL.
+blockExoticSubdeps: true

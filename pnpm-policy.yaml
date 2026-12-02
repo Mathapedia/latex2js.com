@@ -1,0 +1,20 @@
+minimumReleaseAge: 2d
+blockExoticSubdeps: true
+
+maintainers:
+  - pyramation
+scopes:
+  - "@constructive-io"
+  - "@constructive-db"
+  - "@launchql"
+  - "@pgpm"
+  - "@pgpmjs"
+  - "@pgsql"
+packages:
+  - gen-llm-md
+inventory: "@constructive-io/pnpm-policy/inventory.json"
+intersect: true
+
+allowBuilds:
+  esbuild: native binary, fetched by its install script
+  sharp: libvips bindings, native binary fetched at install time
