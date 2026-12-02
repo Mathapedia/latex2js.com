@@ -81,10 +81,18 @@ jobs:
           role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
           aws-region: ${{ vars.AWS_REGION }}
       - name: Deploy the static export
-        env: *deploy-config
+        env:
+          <<: *deploy-config
+          GH_TOKEN: ${{ github.token }}
         run: |
           if [[ "${{ inputs.dry-run }}" == "true" ]]; then
-            pnpm run deploy --dry-run
-          else
-            pnpm run deploy
+            exec pnpm run deploy --dry-run
           fi
+
+          current_sha=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [[ "$GITHUB_SHA" != "$current_sha" ]]; then
+            echo "::notice::Skipping deployment: this export is not from the current main HEAD."
+            exit 0
+          fi
+
+          exec pnpm run deploy
