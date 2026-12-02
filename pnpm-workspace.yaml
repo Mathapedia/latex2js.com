@@ -5,6 +5,8 @@ allowBuilds:
   sharp: true
 minimumReleaseAgeExclude:
   - '@constructive-io/static-site-deploy'
+  - gen-llm-md
+  - jsonldjs
   - '@latex2js/macros@3.2.0'
   - '@latex2js/pstricks@4.2.0'
   - '@latex2js/settings@4.2.0'

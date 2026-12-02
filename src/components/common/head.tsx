@@ -1,9 +1,10 @@
 import NextHead from 'next/head';
-import { createJsonLdBuilder, type JsonLdConfig } from 'jsonldjs';
+import type { JsonLdConfig } from 'jsonldjs';
 import { NextSeo } from 'next-seo';
 
 import { seoConfig } from '@/seo';
 import { siteConfig } from '@/config';
+import { pageGraph, serializeGraph } from '@/lib/jsonld/published';
 
 interface HeadProps {
 	title: string;
@@ -41,7 +42,9 @@ export function Head({
 		description,
 	};
 
-	const jsonLdContent = jsonLdConfig ? createJsonLdBuilder().mergeConfig(jsonLdConfig).build() : null;
+	const jsonLdContent = jsonLdConfig && !noindex
+		? serializeGraph(pageGraph(jsonLdConfig, { url: canonicalUrl || defaultCanonical, title, description }))
+		: null;
 
 	return (
 		<>
