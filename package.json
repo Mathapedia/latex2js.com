@@ -22,7 +22,7 @@
 		"policy:check": "pnpm-policy check"
 	},
 	"engines": {
-		"node": ">=22",
+		"node": ">=22.12",
 		"pnpm": ">=10"
 	},
 	"dependencies": {
