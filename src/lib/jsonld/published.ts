@@ -22,11 +22,13 @@ const entityIds = new Map([
 ]);
 
 function canonicalEntityId(id: string): string {
-	const mapped = URL.parse(entityIds.get(id) ?? id);
-	if (mapped?.protocol !== 'https:' || !mapped.hash) {
+	try {
+		const mapped = new URL(entityIds.get(id) ?? id);
+		if (mapped.protocol === 'https:' && mapped.hash) return mapped.href;
+	} catch {
 		throw new Error(`Unmapped JSON-LD @id: ${id}`);
 	}
-	return mapped.href;
+	throw new Error(`Unmapped JSON-LD @id: ${id}`);
 }
 
 interface PageMetadata {

@@ -24,6 +24,18 @@ describe('published JSON-LD', () => {
 		expect(() => serializeGraph(jsonldGraph)).not.toThrow();
 	});
 
+	it('serializes fragment IRIs on browsers without URL.parse', () => {
+		const parse = jest.spyOn(URL, 'parse').mockImplementation(() => {
+			throw new Error('URL.parse is not available');
+		});
+		try {
+			const id = canonical + '/#website';
+			expect(JSON.parse(serializeGraph([{ '@id': id }]))['@graph']).toEqual([{ '@id': id }]);
+		} finally {
+			parse.mockRestore();
+		}
+	});
+
 	it('rejects unmapped identifiers in both definitions and references', () => {
 		expect(() => serializeGraph([{ '@id': 'software:unmapped', '@type': 'SoftwareApplication' }]))
 			.toThrow('Unmapped JSON-LD @id: software:unmapped');
