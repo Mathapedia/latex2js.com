@@ -34,7 +34,7 @@
 		"react-dom": "19.2.4"
 	},
 	"devDependencies": {
-		"@constructive-io/static-site-deploy": "^0.3.7",
+		"@constructive-io/static-site-deploy": "^0.4.1",
 		"@types/glob": "^8.1.0",
 		"@types/jest": "^29.5.14",
 		"@types/node": "^22.19.7",
