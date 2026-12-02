@@ -26,5 +26,12 @@ pnpm test       # JSON-LD graph validation + registry tests
 
 ```bash
 pnpm build      # next build + llms.txt/md twins + sitemap/robots into out/
-pnpm deploy:all # build, sync to s3://latex2js.com, extensionless copies, CloudFront invalidation
+pnpm run deploy:all # build and deploy locally with AWS credentials
 ```
+
+The Deploy workflow publishes pushes to `main`. In Actions, run **Deploy** on
+`main` to retry, or select **dry-run** to preview without changing production.
+The `production` environment needs `AWS_DEPLOY_ROLE_ARN`, `AWS_REGION`,
+`AWS_S3_BUCKET`, `AWS_CLOUDFRONT_DISTRIBUTION_ID`, and `SITE_URL`.
+See the [shared deployer guide](https://github.com/constructive-io/dev-utils/tree/main/packages/static-site-deploy)
+for one-time AWS OIDC setup.

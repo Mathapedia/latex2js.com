@@ -11,10 +11,10 @@
 		"test:update": "jest --updateSnapshot",
 		"seo": "tsx src/seo/seo.ts",
 		"generate:llm-md": "tsx scripts/generate-llm-markdown.ts",
-		"deploy": "AWS_PROFILE=pyramation aws s3 sync out/ s3://latex2js.com --exclude \"*.md\" --exclude \"llms.txt\" && pnpm run deploy:md",
-		"deploy:md": "AWS_PROFILE=pyramation aws s3 cp out/ s3://latex2js.com --recursive --exclude \"*\" --include \"*.md\" --include \"llms.txt\" --content-type \"text/plain; charset=utf-8\"",
-		"deploy:all": "pnpm run build && pnpm run deploy && ./src/seo/prepare.sh && pnpm run invalidate",
-		"invalidate": "AWS_PROFILE=pyramation aws cloudfront create-invalidation --distribution-id E2IV32FSPB7S79 --paths \"/*\""
+		"deploy": "static-site-deploy deploy --site Mathapedia/latex2js.com --dir out",
+		"deploy:all": "pnpm run build && pnpm run deploy",
+		"deploy:setup": "static-site-deploy setup --site Mathapedia/latex2js.com",
+		"deploy:check": "static-site-deploy check --site Mathapedia/latex2js.com"
 	},
 	"engines": {
 		"node": ">=22",
@@ -34,6 +34,7 @@
 		"react-dom": "19.2.4"
 	},
 	"devDependencies": {
+		"@constructive-io/static-site-deploy": "^0.3.7",
 		"@types/glob": "^8.1.0",
 		"@types/jest": "^29.5.14",
 		"@types/node": "^22.19.7",

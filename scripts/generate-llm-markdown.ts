@@ -5,7 +5,7 @@
 //   - out/llms.txt                 index of the site for LLMs
 //   - out/examples/<slug>.md       markdown twin of each example page
 //   - out/installation/<slug>.md   markdown twin of each installation guide
-// Deployed with text/plain content-type via the deploy:md script.
+// Deployed as text/plain by static-site-deploy.
 // =============================================================================
 
 import fs from 'fs';
