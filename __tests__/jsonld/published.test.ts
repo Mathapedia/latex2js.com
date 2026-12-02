@@ -24,6 +24,15 @@ describe('published JSON-LD', () => {
 		expect(() => serializeGraph(jsonldGraph)).not.toThrow();
 	});
 
+	it('uses the reference site identifiers for shared entities', () => {
+		const published = JSON.parse(serializeGraph(jsonldGraph))['@graph'] as JsonLdEntity[];
+		expect(published.map((entity) => entity['@id'])).toEqual(expect.arrayContaining([
+			'https://danlynch.com/#software:latex2react',
+			'https://danlynch.com/#software:latex2vue',
+			'https://danlynch.com/#software:mathjax',
+		]));
+	});
+
 	it('serializes fragment IRIs on browsers without URL.parse', () => {
 		const parse = jest.spyOn(URL, 'parse').mockImplementation(() => {
 			throw new Error('URL.parse is not available');
