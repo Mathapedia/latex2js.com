@@ -2,10 +2,13 @@
 	"name": "latex2js.com",
 	"version": "1.0.0",
 	"private": true,
+	"packageManager": "pnpm@10.34.5",
 	"scripts": {
 		"dev": "next dev --port 5007",
 		"build": "next build && pnpm run generate:llm-md && pnpm run seo",
 		"start": "next start",
+		"lint": "eslint .",
+		"typecheck": "next typegen && tsc --noEmit",
 		"test": "jest",
 		"test:watch": "jest --watch",
 		"test:update": "jest --updateSnapshot",
@@ -14,10 +17,12 @@
 		"deploy": "static-site-deploy deploy --site Mathapedia/latex2js.com --dir out",
 		"deploy:all": "pnpm run build && pnpm run deploy",
 		"deploy:setup": "static-site-deploy setup --site Mathapedia/latex2js.com",
-		"deploy:check": "static-site-deploy check --site Mathapedia/latex2js.com"
+		"deploy:check": "static-site-deploy check --site Mathapedia/latex2js.com",
+		"policy": "pnpm-policy generate",
+		"policy:check": "pnpm-policy check"
 	},
 	"engines": {
-		"node": ">=22.12",
+		"node": ">=22",
 		"pnpm": ">=10"
 	},
 	"dependencies": {
@@ -28,23 +33,28 @@
 		"jsonldjs": "^0.3.4",
 		"latex2js": "4.5.1",
 		"latex2react": "4.4.4",
-		"next": "16.1.6",
+		"next": "16.4.6",
 		"next-seo": "^6.8.0",
-		"react": "19.2.4",
-		"react-dom": "19.2.4"
+		"react": "19.3.0",
+		"react-dom": "19.3.0"
 	},
 	"devDependencies": {
+		"@constructive-io/pnpm-policy": "0.4.0",
 		"@constructive-io/static-site-deploy": "^0.4.1",
 		"@types/glob": "^8.1.0",
 		"@types/jest": "^29.5.14",
 		"@types/node": "^22.19.7",
-		"@types/react": "19.2.10",
-		"@types/react-dom": "19.2.3",
+		"@types/react": "19.3.0",
+		"@types/react-dom": "19.3.0",
 		"autoprefixer": "^10.4.24",
+		"eslint": "^9.39.2",
+		"eslint-config-next": "16.4.6",
+		"eslint-config-prettier": "^10.1.8",
 		"gen-llm-md": "^0.4.1",
 		"glob": "^11.1.0",
 		"jest": "^29.7.0",
 		"mkdirp": "^3.0.1",
+		"pnpm-policy": "0.6.0",
 		"postcss": "^8.5.6",
 		"schema-dts": "^1.1.5",
 		"tailwindcss": "^3.4.19",

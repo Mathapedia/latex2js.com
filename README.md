@@ -29,7 +29,7 @@ pnpm build      # next build + llms.txt/md twins + sitemap/robots into out/
 pnpm run deploy:all # build and deploy locally with AWS credentials
 ```
 
-To deploy, go to **Actions > Deploy > Run workflow** and select `main`.
+Merging does not deploy. To deploy, go to **Actions > Deploy > Run workflow** and select `main`.
 Select **dry-run** to preview without changing production.
 The `production` environment needs `AWS_DEPLOY_ROLE_ARN`, `AWS_REGION`,
 `AWS_S3_BUCKET`, `AWS_CLOUDFRONT_DISTRIBUTION_ID`, and `SITE_URL`.
