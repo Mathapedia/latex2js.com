@@ -17,7 +17,7 @@
 		"deploy:check": "static-site-deploy check --site Mathapedia/latex2js.com"
 	},
 	"engines": {
-		"node": ">=22",
+		"node": ">=22.12",
 		"pnpm": ">=10"
 	},
 	"dependencies": {

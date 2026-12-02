@@ -1,6 +1,6 @@
 # Site agent guide
 
-This is a Next.js Pages Router site with a static export. Use Node 22+ and pnpm 10.
+This is a Next.js Pages Router site with a static export. Use Node 22.12+ and pnpm 10.
 
 - Build from the repository root with `pnpm build`; it generates the HTML, Markdown twins,
   `llms.txt`, sitemap and robots files in `out/`.
