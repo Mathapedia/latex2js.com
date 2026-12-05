@@ -28,11 +28,11 @@ importers:
         specifier: ^0.3.4
         version: 0.3.4
       latex2js:
-        specifier: 4.5.1
-        version: 4.5.1
+        specifier: 4.6.0
+        version: 4.6.0
       latex2react:
-        specifier: 4.4.4
-        version: 4.4.4(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+        specifier: 4.5.0
+        version: 4.5.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       next:
         specifier: 16.4.6
         version: 16.4.6(@babel/core@7.29.7)(@types/node@22.20.1)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -809,17 +809,17 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@latex2js/macros@3.2.0':
-    resolution: {integrity: sha512-c+wxIDpiW/W5roOBHY3f15GVTKcoemWbE0sOl+1vQj5tDlmXlqhNwCdzNRKSGHBA27MSb3/kHBTxwfhVMJA8Fg==}
+  '@latex2js/macros@3.3.0':
+    resolution: {integrity: sha512-XbxAs0LzpTKZ6h8yQMPhKmNe3Kn9WS7zrcK3NCHwGOZnXH0T5aP07g9MiPlZGr+vKHLM0OWTYhPyW+zjoIyC5w==}
 
-  '@latex2js/pstricks@4.2.1':
-    resolution: {integrity: sha512-xSj3FxH9O/V0czoR10YFmVlz5aN5+q7wcWGKojNqBPWMup4EvlBD27nBxJ4ogrtLfqgKR9vktdzUFjCEbEsA+A==}
+  '@latex2js/pstricks@4.3.0':
+    resolution: {integrity: sha512-aEqH3mx5aYPkbHBg3eoqiORtUQyVroeU4ltWq8IYU2aVnYm4Z34lPKL0D2vNv74iOG+2SWtSSTnqYSnh9lgJww==}
 
-  '@latex2js/settings@4.2.0':
-    resolution: {integrity: sha512-8oAeVuspWZyLxrhg02a+pAijE1jGUjTiEhJGJvLPJAft5Im18WrLeIMy9AYk3oknPjwJJZkkX0ubAB6MykZVww==}
+  '@latex2js/settings@4.3.0':
+    resolution: {integrity: sha512-UMaEotA6OosVJuvNVk/5xrols33Vlz7s4kUZpAF5g7iymnnNdKC5nuL5pXyXAAC3Fezv5/gxcKHr3PP6wi5UAw==}
 
-  '@latex2js/utils@4.2.0':
-    resolution: {integrity: sha512-Rlniv0qwnF7e15MnQMnAN0jeOQCmIwwJxgZ57V3bOqZePGkCnIw4VG2TviRlrA76QsggPAe+G2xPNbe4U1xrDg==}
+  '@latex2js/utils@4.3.0':
+    resolution: {integrity: sha512-b8wEcHmS+17cWgV6KbvOpyNA97GMvlHNjjizh/EkHNYGlbGDPBfTnXSt5AABevCvEtaaCy0Auspn1C7k8SBK6w==}
 
   '@lezer/common@1.5.2':
     resolution: {integrity: sha512-sxQE460fPZyU3sdc8lafxiPwJHBzZRy/udNFynGQky1SePYBdhkBl1kOagA9uT3pxR8K09bOrmTUqA9wb/PjSQ==}
@@ -2441,11 +2441,11 @@ packages:
     resolution: {integrity: sha512-MbjN408fEndfiQXbFQ1vnd+1NoLDsnQW41410oQBXiyXDMYH5z505juWa4KUE1LqxRC7DgOgZDbKLxHIwm27hA==}
     engines: {node: '>=0.10'}
 
-  latex2js@4.5.1:
-    resolution: {integrity: sha512-2Qy2Uz9s/tGAWzR1PBZEjx1dMzgyuTNwsdloGm2DSmwCQ3eSAvtWRRjXt18aa+Q0IYNFS53yjevblEaqdAsatg==}
+  latex2js@4.6.0:
+    resolution: {integrity: sha512-h9rYMG+2hLs4aVv2RFcBg80O9NNySilit/ncBQOTSX9sBqoWbXninvQo6ggIEHGJvQSUGxqLgsvlXBBeKy/pkg==}
 
-  latex2react@4.4.4:
-    resolution: {integrity: sha512-0kdyIMEb6OJQsNlsUWvKxZ7pKZ+LNsEH+8E3Kqm+TgLlK8yRrhMZUz6TbYC3fXVulmbPkisiZqm/MjXPQcC8Hw==}
+  latex2react@4.5.0:
+    resolution: {integrity: sha512-ELkKCYuoYMBP3ASlcLeOiS3zn48wrMSNVfHrJwDibnWQ6pESc8f8giRz4SvTIp1u1tK2yuNN65mheWmXQLhKQA==}
     peerDependencies:
       react: '>=16.8.0'
       react-dom: '>=16.8.0'
@@ -2504,13 +2504,13 @@ packages:
     resolution: {integrity: sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==}
     engines: {node: '>= 0.4'}
 
-  mathjaxjs-react@4.2.0:
-    resolution: {integrity: sha512-pWDpuD/F4jqlRk7vu6e86kQuLSV8AgtKh7eUv+7BU+mYqwVHrbDR00n9s798hJU8MLqJ3MVHl6/Ra+DamQR9Ow==}
+  mathjaxjs-react@4.3.0:
+    resolution: {integrity: sha512-l4aAocmiVvlu/neUawD0NL7TQcgs7n2aeVU2cCCPb3fWe5/oTRbotdFYxuLb5abWnBIpbNMMm3lJ2R+kgmufEw==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
 
-  mathjaxjs@4.2.0:
-    resolution: {integrity: sha512-FvAjuYxJREp3Ars33ShNC9iFd752V/BmAjVMkfTQJVomJbSvNyOFSPPfjSIwabtTuniE4/Kee9xar5+e75SG+A==}
+  mathjaxjs@4.3.0:
+    resolution: {integrity: sha512-E2w+HIrwJ2ZLONEZF/mM70hQ6wK6XSaTkcFZVMnTKMDOfvHYJiFMuqYZC82xSNx6hzKvl/MFj74SDN0+EwpoQQ==}
 
   merge-stream@2.0.0:
     resolution: {integrity: sha512-abv/qOcuPfk3URPfDzmZU1LKmuw8kT+0nIHvKrKgFrwifol/doWcdA4ZqsWQ8ENrFKkd67Mfpo/LovbIUsbt3w==}
@@ -4146,18 +4146,18 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
 
-  '@latex2js/macros@3.2.0': {}
+  '@latex2js/macros@3.3.0': {}
 
-  '@latex2js/pstricks@4.2.1':
+  '@latex2js/pstricks@4.3.0':
     dependencies:
-      '@latex2js/settings': 4.2.0
-      '@latex2js/utils': 4.2.0
+      '@latex2js/settings': 4.3.0
+      '@latex2js/utils': 4.3.0
 
-  '@latex2js/settings@4.2.0':
+  '@latex2js/settings@4.3.0':
     dependencies:
-      '@latex2js/utils': 4.2.0
+      '@latex2js/utils': 4.3.0
 
-  '@latex2js/utils@4.2.0': {}
+  '@latex2js/utils@4.3.0': {}
 
   '@lezer/common@1.5.2': {}
 
@@ -6191,20 +6191,21 @@ snapshots:
     dependencies:
       language-subtag-registry: 0.3.23
 
-  latex2js@4.5.1:
+  latex2js@4.6.0:
     dependencies:
-      '@latex2js/pstricks': 4.2.1
-      '@latex2js/settings': 4.2.0
-      '@latex2js/utils': 4.2.0
+      '@latex2js/pstricks': 4.3.0
+      '@latex2js/settings': 4.3.0
+      '@latex2js/utils': 4.3.0
+      entities: 6.0.1
 
-  latex2react@4.4.4(react-dom@19.3.0(react@19.3.0))(react@19.3.0):
+  latex2react@4.5.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0):
     dependencies:
-      '@latex2js/macros': 3.2.0
-      '@latex2js/pstricks': 4.2.1
-      '@latex2js/utils': 4.2.0
-      latex2js: 4.5.1
-      mathjaxjs: 4.2.0
-      mathjaxjs-react: 4.2.0(react@19.3.0)
+      '@latex2js/macros': 3.3.0
+      '@latex2js/pstricks': 4.3.0
+      '@latex2js/utils': 4.3.0
+      latex2js: 4.6.0
+      mathjaxjs: 4.3.0
+      mathjaxjs-react: 4.3.0(react@19.3.0)
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
@@ -6253,12 +6254,12 @@ snapshots:
 
   math-intrinsics@1.1.0: {}
 
-  mathjaxjs-react@4.2.0(react@19.3.0):
+  mathjaxjs-react@4.3.0(react@19.3.0):
     dependencies:
-      mathjaxjs: 4.2.0
+      mathjaxjs: 4.3.0
       react: 19.3.0
 
-  mathjaxjs@4.2.0: {}
+  mathjaxjs@4.3.0: {}
 
   merge-stream@2.0.0: {}
 
