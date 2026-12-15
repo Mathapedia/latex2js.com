@@ -27,3 +27,4 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm test --ci --runInBand
       - run: pnpm build
+      - run: pnpm run export:check

@@ -18,6 +18,7 @@
 		"deploy:all": "pnpm run build && pnpm run deploy",
 		"deploy:setup": "static-site-deploy setup --site Mathapedia/latex2js.com",
 		"deploy:check": "static-site-deploy check --site Mathapedia/latex2js.com",
+		"export:check": "static-site-deploy check out",
 		"policy": "pnpm-policy generate",
 		"policy:check": "pnpm-policy check"
 	},
@@ -40,7 +41,7 @@
 	},
 	"devDependencies": {
 		"@constructive-io/pnpm-policy": "0.4.0",
-		"@constructive-io/static-site-deploy": "^0.4.1",
+		"@constructive-io/static-site-deploy": "^0.4.4",
 		"@types/glob": "^8.1.0",
 		"@types/jest": "^29.5.14",
 		"@types/node": "^22.19.7",

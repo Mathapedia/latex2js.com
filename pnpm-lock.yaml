@@ -50,8 +50,8 @@ importers:
         specifier: 0.4.0
         version: 0.4.0
       '@constructive-io/static-site-deploy':
-        specifier: ^0.4.1
-        version: 0.4.1
+        specifier: ^0.4.4
+        version: 0.4.4
       '@types/glob':
         specifier: ^8.1.0
         version: 8.1.0
@@ -323,8 +323,8 @@ packages:
   '@constructive-io/pnpm-policy@0.4.0':
     resolution: {integrity: sha512-Dff5ruSy9JZhODYoo8+6OmawacoOwm2OFl9modbk+pCiNp7h5tdY5+w4k86Qrt64l5FDv8pjcctxAEydfqXmxw==}
 
-  '@constructive-io/static-site-deploy@0.4.1':
-    resolution: {integrity: sha512-qFZL7KdoDWGOl8KRUgvidrS0oNgAAbrvYUyY2KlzilaEMCFg4po45wq+szAqEaJHHqJQBM5vI3QBXGn2sSWQ9w==}
+  '@constructive-io/static-site-deploy@0.4.4':
+    resolution: {integrity: sha512-oOjX2ZFf5s5/lKkMEO37AdGgFZwSmikKHIB0lP6YCc567gtMHGp2u3LlDd6FT+4BLJfCINDz3OsJgK90Uwakqg==}
     hasBin: true
 
   '@emnapi/runtime@1.11.3':
@@ -1226,8 +1226,8 @@ packages:
     resolution: {integrity: sha512-KMReFUr0B4t+D+OBkjR3KYqvocp2XaSzO55UcB6mgQMd3KbcE+mWTyvVV7D/zsdEbNnV6acZUutkiHQXvTr1Rw==}
     engines: {node: '>= 8'}
 
-  appstash@0.9.0:
-    resolution: {integrity: sha512-FBv+u8qPDgnY24uZq9qr/lHHTb9AOwYMxHg5gmomg2v/ITRmrLZ9ZbwzpyOpTa72Je4FwNlOXRCvmby745Hjvw==}
+  appstash@0.11.0:
+    resolution: {integrity: sha512-q5gPP/TL8LPJvZ3zanErFHZL8Miv1ibROpyWvSnQBqoA/2NFaM7XAnGaEyOauQqa4GEQlZCSlRCFaRf4LOureQ==}
 
   arg@5.0.2:
     resolution: {integrity: sha512-PYjyFOLKQ9y57JvQ6QLo8dAgNqswh8M1RMJYdQduT6xbWSgK36P/Z/v+p888pM69jMMfS8Xd8F6I1kQ/I9HUGg==}
@@ -3688,10 +3688,11 @@ snapshots:
 
   '@constructive-io/pnpm-policy@0.4.0': {}
 
-  '@constructive-io/static-site-deploy@0.4.1':
+  '@constructive-io/static-site-deploy@0.4.4':
     dependencies:
       12factor-env: 1.34.0
-      appstash: 0.9.0
+      appstash: 0.11.0
+      htmlparser2: 10.1.0
       inquirerer: 4.10.1
 
   '@emnapi/runtime@1.11.3':
@@ -4530,7 +4531,7 @@ snapshots:
       normalize-path: 3.0.0
       picomatch: 2.3.2
 
-  appstash@0.9.0: {}
+  appstash@0.11.0: {}
 
   arg@5.0.2: {}
 
