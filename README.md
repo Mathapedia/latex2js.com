@@ -26,6 +26,7 @@ pnpm test       # JSON-LD graph validation + registry tests
 
 ```bash
 pnpm build      # next build + llms.txt/md twins + sitemap/robots into out/
+pnpm run export:check # fail on missing twitter:card, broken internal links, orphan sitemap pages
 pnpm run deploy:all # build and deploy locally with AWS credentials
 ```
 
